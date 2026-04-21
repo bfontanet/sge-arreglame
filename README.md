@@ -1,7 +1,7 @@
 # SGE-Arréglame
 
 Práctica de Odoo 19 para reparar módulos con errores de configuración y desarrollo.
-<img src="minion_bailando.gif" width="150" alt="Venga, tú puedes">
+<img src="assets/img/minion_bailando.gif" width="150" alt="Venga, tú puedes">
 
 ## Enunciado
 
@@ -28,7 +28,7 @@ Debes reparar los cinco módulos y dejar cada uno operativo.
 	- http://odoo.local:8069/api/examenes
 3. En la vista formulario debe mostrarse correctamente el nombre del alumno en el encabezado o título de la ficha.
 
-   <img src="captura_nombre_alumno_form.jpg" width="500" alt="Ejemplo: nombre del alumno en el formulario">
+	<img src="assets/img/captura_nombre_alumno_form.jpg" width="500" alt="Ejemplo: nombre del alumno en el formulario">
 
 4. Los cinco módulos deben poder convivir instalados a la vez en la misma instancia de Odoo 19.
    > **Nota:** cada módulo tiene su propio nombre técnico y modelo. No copies código de un módulo a otro, cada uno se resuelve de forma independiente.
