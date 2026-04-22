@@ -1,0 +1,33 @@
+<odoo>
+  <data>
+
+    <record model="ir.actions.act_window" id="action_examen_c">
+      <field name="name">Listado de Exámenes C</field>
+      <field name="res_model">examen.examen_c</field>
+      <field name="view_mode">list,form</field>
+    </record>
+
+    <menuitem name="Gestión de Exámenes C" 
+              id="examen_menu_root_c" />
+
+    <menuitem name="Mostrar Exámenes C" 
+              id="examen_menu_notas_c" 
+              parent="examen_menu_root_c" 
+              action="action_examen_c" />
+             
+    <record model="ir.ui.view" id="examen_list_c">
+      <field name="name">Lista de Exámenes C</field>
+      <field name="model">examen.examen_c</field>
+      <field name="type">list</field>
+      <field name="arch" type="xml">
+          <list>
+              <field name="nombre_alumno"/>
+              <field name="apellidos_alumno"/>
+              <field name="modulo"/>
+              <field name="nota"/>
+          </list>
+      </field>
+    </record> 
+
+  </data>
+</odoo>
