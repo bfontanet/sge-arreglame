@@ -1,5 +1,6 @@
 <odoo>
   <data>
+
     <record model="ir.actions.act_window" id="action_examen_d">
       <field name="name">Listado de Exámenes D</field>
       <field name="res_model">examen.examen_d</field>
@@ -27,5 +28,6 @@
           </list>
       </field>
     </record> 
+    
   </data>
 </odoo>
