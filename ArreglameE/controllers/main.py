@@ -1,10 +1,10 @@
 import json
 from odoo import http
-from odoo.http import request, Response
+from odoo.http import request
 
-class ExamenController(http.Controller):
+class Main(http.Controller):
 
-    @http.route('/api/examenes', auth="public", type='http', methods=['GET'])
+    @http.route('/api/examenes', type='http', auth="none")
     def obtener_examenes(self):
         examenes = request.env['examen.examen_e'].sudo().search([])
         data = {
@@ -18,4 +18,6 @@ class ExamenController(http.Controller):
                 for examen in examenes
             ]
         }
-        return Response(json.dumps(data), content_type='application/json', status=200)
+        json_result=json.dumps(data)
+
+        return request.make_response(json_result, headers=[('Content-Type', 'application/json')])
