@@ -7,6 +7,9 @@
       <field name="view_mode">list,form</field>
     </record>
 
+    <menuitem name="Exámenes B" 
+          id="examen_menu_root_b"/>
+
     <menuitem name="Mostrar Exámenes B" 
               id="examen_menu_notas_b" 
               parent="examen_menu_root_b" 
@@ -15,14 +18,14 @@
     <record model="ir.ui.view" id="examen_list_b">
       <field name="name">Lista de Exámenes B</field>
       <field name="model">examen.examen_b</field>
-      <field name="type">list</field>
+      <field name="type">tree</field>
       <field name="arch" type="xml">
-          <list>
+          <tree>
               <field name="nombre_alumno"/>
               <field name="apellidos_alumno"/>
               <field name="modulo"/>
               <field name="nota"/>
-          </list>
+          </tree>
       </field>
     </record> 
 
