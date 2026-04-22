@@ -4,7 +4,7 @@ from odoo.http import request, Response
 
 class ExamenController(http.Controller):
 
-    @http.route('/api/examenes', auth="public", type='http', methods=['GET'])
+    @http.route('/api/examenes', auth="public", type='http')
     def obtener_examenes(self):
         examenes = request.env['examen.examen_e'].sudo().search([])
         data = {
