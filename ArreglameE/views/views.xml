@@ -17,14 +17,14 @@
     <record model="ir.ui.view" id="examen_list_e">
       <field name="name">Lista de Exámenes E</field>
       <field name="model">examen.examen_e</field>
-      <field name="type">list</field>
+      <field name="type">tree</field>
       <field name="arch" type="xml">
-          <list>
+          <tree>
               <field name="nombre_alumno"/>
               <field name="apellidos_alumno"/>
               <field name="modulo"/>
               <field name="nota"/>
-          </list>
+          </tree>
       </field>
     </record> 
   </data>
