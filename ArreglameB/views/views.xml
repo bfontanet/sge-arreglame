@@ -9,7 +9,6 @@
 
     <menuitem name="Mostrar Exámenes B" 
               id="examen_menu_notas_b" 
-              parent="examen_menu_root_b" 
               action="action_examen_b" />
           
     <record model="ir.ui.view" id="examen_list_b">
