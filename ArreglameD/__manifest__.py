@@ -12,5 +12,6 @@
     'data': [
         'security/ir.model.access.csv',
         'data/sample.xml',
+        'views/views.xml',
     ]
 }
