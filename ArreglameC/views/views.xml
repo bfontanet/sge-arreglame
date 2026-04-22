@@ -4,7 +4,7 @@
     <record model="ir.actions.act_window" id="action_examen_c">
       <field name="name">Listado de Exámenes C</field>
       <field name="res_model">examen.examen_c</field>
-      <field name="view_mode">list</field>
+      <field name="view_mode">list,form</field>
     </record>
 
     <menuitem name="Gestión de Exámenes C" 
@@ -18,7 +18,6 @@
     <record model="ir.ui.view" id="examen_list_c">
       <field name="name">Lista de Exámenes C</field>
       <field name="model">examen.examen_c</field>
-      <field name="type">list</field>
       <field name="arch" type="xml">
           <list>
               <field name="nombre_alumno"/>
@@ -27,7 +26,22 @@
               <field name="nota"/>
           </list>
       </field>
-    </record> 
+    </record>
+
+    <record model="ir.ui.view" id="examen_form_c">
+      <field name="name">Ficha de Examen C</field>
+      <field name="model">examen.examen_c</field>
+      <field name="arch" type="xml">
+          <form>
+              <h1><field name="nombre_alumno"/></h1>
+              <group>
+                  <field name="apellidos_alumno"/>
+                  <field name="modulo"/>
+                  <field name="nota"/>
+              </group>
+          </form>
+      </field>
+    </record>
 
   </data>
 </odoo>
