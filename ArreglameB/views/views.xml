@@ -7,9 +7,12 @@
       <field name="view_mode">list,form</field>
     </record>
 
+    <menuitem name="Gestión Examenes B"
+    id="examen_menu_root_b"/>
+
     <menuitem name="Mostrar Exámenes B" 
               id="examen_menu_notas_b" 
-               
+              parent="examen_menu_root_b" 
               action="action_examen_b" />
           
     <record model="ir.ui.view" id="examen_list_b">
