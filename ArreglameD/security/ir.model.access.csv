@@ -1,0 +1,2 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+acl_examen_d,examen_d_default,model_examen_examen_d,base.group_user,1,1,1,1
