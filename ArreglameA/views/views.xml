@@ -1,0 +1,33 @@
+<odoo>
+  <data>
+
+    <record model="ir.actions.act_window" id="action_examen_a">
+      <field name="name">Listado de Exámenes A</field>
+      <field name="res_model">examen.examen_a</field>
+      <field name="view_mode">list,form</field>
+    </record>
+
+    <menuitem name="Gestión de Exámenes A" 
+              id="examen_menu_root_a" />
+
+    <menuitem name="Mostrar Exámenes A" 
+              id="examen_menu_notas_a" 
+              parent="examen_menu_root_a" 
+              action="action_examen_a" />
+             
+    <record model="ir.ui.view" id="examen_list_a">
+      <field name="name">Lista de Exámenes A</field>
+      <field name="model">examen.examen_a</field>
+      <field name="type">list</field>
+      <field name="arch" type="xml">
+          <list>
+              <field name="nombre_alumno"/>
+              <field name="apellidos_alumno"/>
+              <field name="modulo"/>
+              <field name="nota"/>
+          </list>
+      </field>
+    </record> 
+
+  </data>
+</odoo>
