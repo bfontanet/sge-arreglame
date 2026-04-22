@@ -1,0 +1,45 @@
+<odoo>
+    <data noupdate="0">
+        <record id="examen_d_1" model="examen.examen_d">
+            <field name="nombre_alumno">Laura</field>
+            <field name="apellidos_alumno">Gómez</field>
+            <field name="modulo">sge</field>
+            <field name="nota">8.5</field>
+        </record>
+
+        <record id="examen_d_2" model="examen.examen_d">
+            <field name="nombre_alumno">Pedro</field>
+            <field name="apellidos_alumno">Sánchez</field>
+            <field name="modulo">add</field>
+            <field name="nota">7.0</field>
+        </record>
+
+        <record id="examen_d_3" model="examen.examen_d">
+            <field name="nombre_alumno">Ana</field>
+            <field name="apellidos_alumno">Martínez</field>
+            <field name="modulo">pmdm</field>
+            <field name="nota">9.2</field>
+        </record>
+
+        <record id="examen_d_4" model="examen.examen_d">
+            <field name="nombre_alumno">Juan</field>
+            <field name="apellidos_alumno">Pérez</field>
+            <field name="modulo">psp</field>
+            <field name="nota">6.8</field>
+        </record>
+
+        <record id="examen_d_5" model="examen.examen_d">
+            <field name="nombre_alumno">Carmen</field>
+            <field name="apellidos_alumno">Ruiz</field>
+            <field name="modulo">eie</field>
+            <field name="nota">8.0</field>
+        </record>
+
+        <record id="examen_d_6" model="examen.examen_d">
+            <field name="nombre_alumno">Diego</field>
+            <field name="apellidos_alumno">Fernández</field>
+            <field name="modulo">fct</field>
+            <field name="nota">7.5</field>
+        </record>
+    </data>
+</odoo>
