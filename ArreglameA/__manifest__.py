@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 {
-    'name': "Gestión de Exámenes A",
+    'name': "Gestión de Exámenes A - Cambiado",
     'summary': "Módulo para gestionar exámenes y calificaciones",
     'description': "Registro de exámenes, alumnos, módulos impartidos y calificaciones.",
     'author': "Bego Fontanet",
