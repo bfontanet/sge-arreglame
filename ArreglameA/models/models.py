@@ -5,6 +5,8 @@ class Examen(models.Model):
     _name = 'examen.examen_a'
     _description = 'Modelo para gestionar exámenes'
 
+    _rec_name = 'nombre_alumno'
+
     nombre_alumno = fields.Char(string="Nombre del Alumno", required=True)
     apellidos_alumno = fields.Char(string="Apellidos del Alumno", required=True)
     modulo = fields.Selection([
