@@ -11,6 +11,7 @@
     'depends': ['base'],
     'data': [
         'security/ir.model.access.csv',
+        'views/views.xml', 
         'data/sample.xml',
     ]
 }
